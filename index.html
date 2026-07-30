@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>tuhandle // DevSecOps</title>
+<meta name="description" content="Portfolio DevOps / DevSecOps: infraestructura cloud, Kubernetes, CI/CD y seguridad.">
+<style>
+  /* ====== Tokens ====== */
+  :root{
+    --bg:        #0a0b0f;
+    --bg-soft:   #111318;
+    --line:      #1e2129;
+    --text:      #e7e9ee;
+    --muted:     #8b909c;
+    --dim:       #5a5f6b;
+    --accent:    #22d3a6;   /* verde-teal, mas "infra" que rojo puro */
+    --accent-2:  #7c9cff;   /* azul para el degradado del nombre */
+    --danger:    #ff5470;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior:smooth; }
+
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--sans);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  ::selection{ background:var(--accent); color:#04120d; }
+
+  a{ color:inherit; text-decoration:none; }
+
+  :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+
+  .wrap{ width:min(1100px, 90vw); margin-inline:auto; }
+
+  /* ====== Nav ====== */
+  header.nav{
+    position:sticky; top:0; z-index:50;
+    backdrop-filter:blur(10px);
+    background:color-mix(in srgb, var(--bg) 80%, transparent);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{ display:flex; align-items:center; justify-content:space-between; padding:18px 0; }
+  .logo{ font-family:var(--mono); font-weight:700; letter-spacing:.5px; font-size:1.05rem; }
+  .logo b{ color:var(--accent); }
+  .nav-links{ display:flex; gap:28px; font-family:var(--mono); font-size:.85rem; color:var(--muted); }
+  .nav-links a{ transition:color .2s; }
+  .nav-links a:hover{ color:var(--text); }
+
+  /* ====== Hero ====== */
+  .hero{ padding:120px 0 90px; }
+  .eyebrow{
+    font-family:var(--mono); font-size:.78rem; letter-spacing:3px;
+    color:var(--accent); text-transform:uppercase;
+    display:flex; align-items:center; gap:14px; margin-bottom:26px;
+  }
+  .eyebrow::before{ content:""; width:34px; height:1px; background:var(--accent); }
+
+  .hero h1{
+    font-size:clamp(2.6rem, 7vw, 5rem);
+    line-height:1.05; font-weight:700; letter-spacing:-1.5px;
+  }
+  .hero h1 .name{
+    background:linear-gradient(100deg, var(--accent), var(--accent-2));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .handle{
+    font-family:var(--mono); color:var(--danger);
+    font-size:clamp(1rem,2.5vw,1.35rem); margin-top:14px;
+  }
+  .cursor{ display:inline-block; width:.6ch; background:var(--danger); animation:blink 1.1s steps(1) infinite; }
+  @keyframes blink{ 50%{ opacity:0; } }
+
+  .bio{ margin-top:34px; max-width:600px; color:var(--muted); font-size:1.05rem; }
+  .bio strong{ color:var(--text); }
+  .bio .certs{ font-family:var(--mono); color:var(--text); margin-top:6px; letter-spacing:.5px; }
+
+  .cta-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:40px; }
+  .btn{
+    font-family:var(--mono); font-size:.9rem; padding:14px 22px; border-radius:8px;
+    border:1px solid var(--line); background:var(--bg-soft); color:var(--text);
+    display:inline-flex; align-items:center; gap:9px; cursor:pointer;
+    transition:transform .15s, border-color .2s, background .2s;
+  }
+  .btn:hover{ transform:translateY(-2px); border-color:var(--dim); }
+  .btn.primary{ background:var(--accent); color:#04120d; border-color:var(--accent); font-weight:600; }
+  .btn.primary:hover{ background:color-mix(in srgb, var(--accent) 88%, white); }
+
+  /* ====== Section shell ====== */
+  section.block{ padding:70px 0; border-top:1px solid var(--line); }
+  .sec-label{
+    font-family:var(--mono); font-size:.78rem; letter-spacing:3px; text-transform:uppercase;
+    color:var(--accent); display:flex; align-items:center; gap:14px; margin-bottom:36px;
+  }
+  .sec-label::before{ content:""; width:34px; height:1px; background:var(--accent); }
+
+  /* ====== Stack ====== */
+  .chips{ display:flex; flex-wrap:wrap; gap:10px; }
+  .chip{
+    font-family:var(--mono); font-size:.82rem; color:var(--muted);
+    border:1px solid var(--line); padding:8px 14px; border-radius:6px; background:var(--bg-soft);
+    transition:color .2s, border-color .2s;
+  }
+  .chip:hover{ color:var(--text); border-color:var(--dim); }
+
+  /* ====== Work ====== */
+  .cards{ display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:18px; }
+  .card{
+    border:1px solid var(--line); border-radius:12px; padding:26px; background:var(--bg-soft);
+    transition:transform .18s, border-color .2s;
+  }
+  .card:hover{ transform:translateY(-4px); border-color:var(--dim); }
+  .card .tag{ font-family:var(--mono); font-size:.72rem; letter-spacing:2px; color:var(--accent); text-transform:uppercase; }
+  .card h3{ font-size:1.25rem; margin:12px 0 10px; letter-spacing:-.3px; }
+  .card p{ color:var(--muted); font-size:.95rem; }
+  .card .meta{ margin-top:16px; font-family:var(--mono); font-size:.78rem; color:var(--dim); }
+  .card a.link{ display:inline-block; margin-top:16px; font-family:var(--mono); font-size:.85rem; color:var(--accent); }
+  .card a.link:hover{ text-decoration:underline; }
+
+  /* ====== Footer ====== */
+  footer{ padding:60px 0 80px; border-top:1px solid var(--line); text-align:center; }
+  footer .flinks{ display:flex; gap:24px; justify-content:center; font-family:var(--mono); font-size:.9rem; color:var(--muted); flex-wrap:wrap; }
+  footer .flinks a:hover{ color:var(--accent); }
+  footer .copy{ margin-top:28px; font-family:var(--mono); font-size:.75rem; color:var(--dim); }
+
+  @media (max-width:640px){
+    .nav-links{ gap:18px; }
+    .hero{ padding:80px 0 60px; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{ animation:none !important; scroll-behavior:auto !important; transition:none !important; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="logo">tuhandle<b>.</b></div>
+      <nav class="nav-links">
+        <a href="#stack">stack</a>
+        <a href="#work">work</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="wrap hero">
+    <div class="eyebrow">DevOps &middot; DevSecOps</div>
+    <h1>Hola, soy <span class="name">Tu Nombre.</span></h1>
+    <div class="handle">// tuhandle <span class="cursor">&nbsp;</span></div>
+
+    <div class="bio">
+      Administrador de sistemas e ingeniero de infraestructura cloud.
+      <span class="certs">AWS &middot; Kubernetes &middot; CI/CD &middot; Security</span>
+      <p style="margin-top:12px">Construyo pipelines seguros y automatizo <strong>infraestructura reproducible</strong>.</p>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn primary" href="#work">&#9656; Ver proyectos</a>
+      <a class="btn" href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </main>
+
+  <!-- STACK -->
+  <section class="block" id="stack">
+    <div class="wrap">
+      <div class="sec-label">Stack</div>
+      <div class="chips">
+        <span class="chip">AWS</span>
+        <span class="chip">Azure</span>
+        <span class="chip">Kubernetes</span>
+        <span class="chip">Docker</span>
+        <span class="chip">Terraform</span>
+        <span class="chip">CodePipeline</span>
+        <span class="chip">ArgoCD</span>
+        <span class="chip">Istio</span>
+        <span class="chip">Prometheus</span>
+        <span class="chip">Grafana</span>
+        <span class="chip">Falco</span>
+        <span class="chip">Linux</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="sec-label">Proyectos</div>
+      <div class="cards">
+
+        <article class="card">
+          <span class="tag">Security &middot; Azure</span>
+          <h3>Honeypot Lab con Cowrie</h3>
+          <p>Despliegue de honeypot en Azure con port knocking dinamico via iptables y alertas en tiempo real por Telegram. Analisis forense del trafico capturado.</p>
+          <div class="meta">Cowrie &middot; iptables &middot; Telegram &middot; Azure</div>
+          <a class="link" href="#">Leer documentacion &rarr;</a>
+        </article>
+
+        <article class="card">
+          <span class="tag">CI/CD &middot; AWS</span>
+          <h3>Pipeline CI/CD en AWS</h3>
+          <p>Pipeline completo con Elastic Beanstalk, CodeBuild, CodePipeline y RDS, integrado con Bitbucket. Despliegue automatizado extremo a extremo.</p>
+          <div class="meta">CodePipeline &middot; Beanstalk &middot; RDS &middot; Bitbucket</div>
+          <a class="link" href="#">Leer documentacion &rarr;</a>
+        </article>
+
+        <article class="card">
+          <span class="tag">Microservicios</span>
+          <h3>Plataforma en Kubernetes</h3>
+          <p>Arquitectura de microservicios sobre k3s con Istio, cert-manager y observabilidad completa (Prometheus, Grafana, Loki, Tempo). GitOps con ArgoCD.</p>
+          <div class="meta">k3s &middot; Istio &middot; ArgoCD &middot; Grafana</div>
+          <a class="link" href="#">Proximamente &rarr;</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="wrap">
+      <div class="flinks">
+        <a href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tucorreo@ejemplo.com">Email</a>
+      </div>
+      <div class="copy">&copy; 2026 tuhandle // hecho con html, css y un poco de js</div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll suave para navegadores sin soporte nativo de scroll-behavior
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+  </script>
+
+</body>
+</html>
