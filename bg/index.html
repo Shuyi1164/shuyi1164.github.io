@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilian L. // DevSecOps и дигитална криминалистика</title>
+<meta name="description" content="Портфолио DevSecOps: облачна инфраструктура, реакция при инциденти, дигитална криминалистика и втвърдяване на системи.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="logo">il<b>_</b></div>
+      <nav class="nav-links">
+        <a href="#about">за мен</a>
+        <a href="#skills">умения</a>
+        <a href="#experience">опит</a>
+        <a href="#work">проекти</a>
+        <a href="#contact">контакт</a>
+        <div class="lang-switch">
+          <a href="../es/index.html">ES</a>
+          <a href="../en/index.html">EN</a>
+          <a class="active" href="../bg/index.html">BG</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap hero">
+    <div>
+      <div class="eyebrow"><span class="p1">root@lab:~$</span> whoami <span class="p2">--role</span></div>
+      <h1>Здравей, аз съм <span class="name">Ilian L.</span></h1>
+      <div class="handle">// DevSecOps &middot; SOC &middot; Дигитална криминалистика <span class="cursor">&nbsp;</span></div>
+
+      <div class="bio">
+        <strong>Техник по мрежови системи</strong>, специализиран в <strong>киберсигурност в ИТ среди</strong>,
+        с фокус върху реакция при инциденти, дигитална криминалистика и сигурна облачна инфраструктура.
+        <p style="margin-top:12px">Съчетавам автоматизация на инфраструктурата със защитен анализ: от втвърдяване на сървър до реконструкция на инцидент от паметов дъмп.</p>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#work">&#9656; Виж проектите</a>
+        <a class="btn" href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="term">
+      <div class="term-bar">
+        <span></span><span></span><span></span>
+        <span class="term-title">incident_log.sh</span>
+      </div>
+      <div class="term-body">
+        <div class="ln"><span class="ts">[00:01]</span><span class="cmd">$ volatility3 -f memdump.raw windows.pslist</span></div>
+        <div class="ln"><span class="ts">[00:02]</span><span class="out">124 изброени процеса &middot; 1 маркиран като подозрителен</span></div>
+        <div class="ln"><span class="ts">[00:03]</span><span class="cmd">$ tshark -r evid-net-01.pcap -Y "http"</span></div>
+        <div class="ln"><span class="ts">[00:04]</span><span class="warn">[WARN] открит C2 beacon &middot; VT корелация: положителна</span></div>
+        <div class="ln"><span class="ts">[00:05]</span><span class="cmd">$ terraform apply -auto-approve</span></div>
+        <div class="ln"><span class="ts">[00:06]</span><span class="ok">[OK] инфраструктурата е разгърната &middot; 0 грешки</span></div>
+      </div>
+    </div>
+  </main>
+
+  <section class="block" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-label">За мен</div>
+        <p class="bio" style="max-width:640px; margin-top:0">
+          Моето обучение съчетава инфраструктурната част – мрежи, системи, облак – със защитната част:
+          втвърдяване на системи, регулаторно съответствие и криминалистичен анализ. Особено ме
+          интересува дигиталното разследване, насочено към реалното решаване на инциденти, както от
+          техническа гледна точка, така и чрез изготвяне на ясни и защитими експертни доклади.
+        </p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span class="k">Текущо обучение</span><span class="v">Специализиран курс по киберсигурност в ИТ среди (EQF 5)</span></div>
+        <div class="fact"><span class="k">Предишно обучение</span><span class="v">Старши техник по администриране на мрежови системи (EQF 5)</span></div>
+        <div class="fact"><span class="k">Фокус</span><span class="v">DFIR &middot; SOC &middot; Сигурна инфраструктура</span></div>
+        <div class="fact"><span class="k">Езици</span><span class="v">Английски C1&ndash;C2</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-label">Технически умения</div>
+      <div class="skill-groups">
+        <div class="skill-card">
+          <h3>SOC и реакция при инциденти</h3>
+          <div class="chips">
+            <span class="chip">Wireshark</span><span class="chip">Wazuh</span><span class="chip">Suricata</span>
+            <span class="chip">Cowrie</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">T-Pot</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Дигитална криминалистика</h3>
+          <div class="chips">
+            <span class="chip">Volatility 3</span><span class="chip">CAINE</span><span class="chip">FTK Imager</span>
+            <span class="chip">Autopsy</span><span class="chip">Eric Zimmerman tools</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Втвърдяване, съответствие и управление</h3>
+          <div class="chips">
+            <span class="chip">Криптография</span><span class="chip">Hardening Linux</span><span class="chip">Hardening Windows</span>
+            <span class="chip">ISO 27001</span><span class="chip">ENS</span><span class="chip">NIS2</span><span class="chip">GDPR</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Мрежи и мрежова сигурност</h3>
+          <div class="chips">
+            <span class="chip">OPNsense</span><span class="chip">Pi-hole</span><span class="chip">BIND9</span>
+            <span class="chip">VPN</span><span class="chip">TCP/IP</span><span class="chip">Cisco CCNAv7</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>DevSecOps и инфраструктура</h3>
+          <div class="chips">
+            <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Kubernetes</span><span class="chip">Docker</span>
+            <span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span>
+            <span class="chip">SonarQube</span><span class="chip">Trivy</span><span class="chip">ELK</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Етично хакерство</h3>
+          <div class="chips">
+            <span class="chip">nmap</span><span class="chip">Kali Linux</span><span class="chip">Burp Suite</span>
+            <span class="chip">Metasploit</span><span class="chip">gobuster</span><span class="chip">Nessus</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="sec-label">Опит</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">03/2024 &ndash; 06/2024</div>
+          <h3>Стаж в облачна инфраструктура</h3>
+          <div class="role">Capgemini</div>
+          <ul>
+            <li>Разработка на PL/SQL решения чрез Database Shadowing, с Oracle SQL Developer и управление на бази данни като Exadata и GoldenGate.</li>
+            <li>Наблюдение на инстанции в Azure с Prometheus, Centreon и Grafana.</li>
+            <li>Систематично документиране на процедури по инсталация, конфигурация и наблюдение.</li>
+            <li>Участие в Agile Scrum, с ежеседмични прегледи и ретроспективи на спринта.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="certifications">
+    <div class="wrap">
+      <div class="sec-label">Сертификати</div>
+      <div class="certs-list">
+        <div class="cert"><div><h4>CCNAv7</h4><div class="issuer">Cisco</div></div><div class="date">09/2023</div></div>
+        <div class="cert"><div><h4>Certified Kubernetes Administrator (CKA)</h4><div class="issuer">Udemy</div></div><div class="date">08/2024</div></div>
+        <div class="cert"><div><h4>DevOps: от начинаещ до напреднал</h4><div class="issuer">Udemy</div></div><div class="date">06/2024</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="sec-label">Проекти</div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">Security &middot; Azure</span>
+          <h3>Honeypot с Cowrie</h3>
+          <p>Разгръщане на honeypot в Azure с динамично port knocking чрез iptables и известия в реално време през Telegram. Криминалистичен анализ на прихванатия трафик.</p>
+          <div class="meta">Cowrie &middot; iptables &middot; Telegram &middot; Azure</div>
+          <a class="link" href="#">Виж документацията &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="tag">CI/CD &middot; AWS</span>
+          <h3>CI/CD Pipeline в AWS</h3>
+          <p>Пълен pipeline с Elastic Beanstalk, CodeBuild, CodePipeline и RDS, интегриран с Bitbucket. Автоматизирано разгръщане от край до край.</p>
+          <div class="meta">CodePipeline &middot; Beanstalk &middot; RDS &middot; Bitbucket</div>
+          <a class="link" href="#">Виж документацията &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="tag">Микросървизи</span>
+          <h3>Платформа в Kubernetes</h3>
+          <p>Микросървизна архитектура върху k3s с Istio, cert-manager и пълна наблюдаемост (Prometheus, Grafana, Loki, Tempo). GitOps с ArgoCD.</p>
+          <div class="meta">k3s &middot; Istio &middot; ArgoCD &middot; Grafana</div>
+          <a class="link" href="#">Очаквайте скоро &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="flinks">
+        <a href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="../index.html">Смени езика</a>
+      </div>
+      <div class="copy">&copy; 2026 il_ // направено с html, css и малко js</div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilian L. // DevSecOps & Digital Forensics</title>
+<meta name="description" content="DevSecOps portfolio: cloud infrastructure, incident response, digital forensics and hardening.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="logo">il<b>_</b></div>
+      <nav class="nav-links">
+        <a href="#about">about</a>
+        <a href="#skills">skills</a>
+        <a href="#experience">experience</a>
+        <a href="#work">work</a>
+        <a href="#contact">contact</a>
+        <div class="lang-switch">
+          <a href="../es/index.html">ES</a>
+          <a class="active" href="../en/index.html">EN</a>
+          <a href="../bg/index.html">BG</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap hero">
+    <div>
+      <div class="eyebrow"><span class="p1">root@lab:~$</span> whoami <span class="p2">--role</span></div>
+      <h1>Hi, I'm <span class="name">Ilian L.</span></h1>
+      <div class="handle">// DevSecOps &middot; SOC &middot; Digital forensics <span class="cursor">&nbsp;</span></div>
+
+      <div class="bio">
+        <strong>Network Systems Technician</strong> specialized in <strong>IT cybersecurity</strong>,
+        focused on incident response, digital forensics and secure cloud infrastructure.
+        <p style="margin-top:12px">I combine infrastructure automation with defensive analysis: from hardening a server to reconstructing an incident from a memory image.</p>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#work">&#9656; View projects</a>
+        <a class="btn" href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="term">
+      <div class="term-bar">
+        <span></span><span></span><span></span>
+        <span class="term-title">incident_log.sh</span>
+      </div>
+      <div class="term-body">
+        <div class="ln"><span class="ts">[00:01]</span><span class="cmd">$ volatility3 -f memdump.raw windows.pslist</span></div>
+        <div class="ln"><span class="ts">[00:02]</span><span class="out">124 processes listed &middot; 1 flagged suspicious</span></div>
+        <div class="ln"><span class="ts">[00:03]</span><span class="cmd">$ tshark -r evid-net-01.pcap -Y "http"</span></div>
+        <div class="ln"><span class="ts">[00:04]</span><span class="warn">[WARN] C2 beacon detected &middot; VT correlation: positive</span></div>
+        <div class="ln"><span class="ts">[00:05]</span><span class="cmd">$ terraform apply -auto-approve</span></div>
+        <div class="ln"><span class="ts">[00:06]</span><span class="ok">[OK] infrastructure deployed &middot; 0 errors</span></div>
+      </div>
+    </div>
+  </main>
+
+  <section class="block" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-label">About me</div>
+        <p class="bio" style="max-width:640px; margin-top:0">
+          My background combines the infrastructure side, networks, systems, cloud, with the defensive
+          side: hardening, regulatory compliance and forensic analysis. I'm particularly interested in
+          digital investigation aimed at solving real incidents, both from a technical standpoint and
+          through clear, defensible expert reports.
+        </p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span class="k">Current training</span><span class="v">Specialization course in IT cybersecurity (EQF 5)</span></div>
+        <div class="fact"><span class="k">Prior training</span><span class="v">Higher Technician in Network Systems Administration (EQF 5)</span></div>
+        <div class="fact"><span class="k">Focus</span><span class="v">DFIR &middot; SOC &middot; Secure infrastructure</span></div>
+        <div class="fact"><span class="k">Languages</span><span class="v">English C1&ndash;C2</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-label">Technical skills</div>
+      <div class="skill-groups">
+        <div class="skill-card">
+          <h3>SOC &amp; Incident Response</h3>
+          <div class="chips">
+            <span class="chip">Wireshark</span><span class="chip">Wazuh</span><span class="chip">Suricata</span>
+            <span class="chip">Cowrie</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">T-Pot</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Digital forensics</h3>
+          <div class="chips">
+            <span class="chip">Volatility 3</span><span class="chip">CAINE</span><span class="chip">FTK Imager</span>
+            <span class="chip">Autopsy</span><span class="chip">Eric Zimmerman tools</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Hardening, compliance &amp; governance</h3>
+          <div class="chips">
+            <span class="chip">Cryptography</span><span class="chip">Linux hardening</span><span class="chip">Windows hardening</span>
+            <span class="chip">ISO 27001</span><span class="chip">ENS</span><span class="chip">NIS2</span><span class="chip">GDPR</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Networking &amp; network security</h3>
+          <div class="chips">
+            <span class="chip">OPNsense</span><span class="chip">Pi-hole</span><span class="chip">BIND9</span>
+            <span class="chip">VPN</span><span class="chip">TCP/IP</span><span class="chip">Cisco CCNAv7</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>DevSecOps &amp; infrastructure</h3>
+          <div class="chips">
+            <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Kubernetes</span><span class="chip">Docker</span>
+            <span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span>
+            <span class="chip">SonarQube</span><span class="chip">Trivy</span><span class="chip">ELK</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Ethical hacking</h3>
+          <div class="chips">
+            <span class="chip">nmap</span><span class="chip">Kali Linux</span><span class="chip">Burp Suite</span>
+            <span class="chip">Metasploit</span><span class="chip">gobuster</span><span class="chip">Nessus</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="sec-label">Experience</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">03/2024 &ndash; 06/2024</div>
+          <h3>Cloud &amp; Infrastructure Internship</h3>
+          <div class="role">Capgemini</div>
+          <ul>
+            <li>Developed PL/SQL solutions through Database Shadowing, using Oracle SQL Developer and managing databases such as Exadata and GoldenGate.</li>
+            <li>Monitored Azure instances with Prometheus, Centreon and Grafana.</li>
+            <li>Systematically documented installation, configuration and monitoring procedures.</li>
+            <li>Participated in Agile Scrum, with weekly sprint reviews and retrospectives.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="certifications">
+    <div class="wrap">
+      <div class="sec-label">Certifications</div>
+      <div class="certs-list">
+        <div class="cert"><div><h4>CCNAv7</h4><div class="issuer">Cisco</div></div><div class="date">09/2023</div></div>
+        <div class="cert"><div><h4>Certified Kubernetes Administrator (CKA)</h4><div class="issuer">Udemy</div></div><div class="date">08/2024</div></div>
+        <div class="cert"><div><h4>DevOps: Beginner to Advanced</h4><div class="issuer">Udemy</div></div><div class="date">06/2024</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="sec-label">Projects</div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">Security &middot; Azure</span>
+          <h3>Cowrie Honeypot</h3>
+          <p>Honeypot deployed on Azure with dynamic port knocking via iptables and real-time Telegram alerts. Forensic analysis of the captured traffic.</p>
+          <div class="meta">Cowrie &middot; iptables &middot; Telegram &middot; Azure</div>
+          <a class="link" href="#">Read documentation &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="tag">CI/CD &middot; AWS</span>
+          <h3>CI/CD Pipeline on AWS</h3>
+          <p>Full pipeline with Elastic Beanstalk, CodeBuild, CodePipeline and RDS, integrated with Bitbucket. End-to-end automated deployment.</p>
+          <div class="meta">CodePipeline &middot; Beanstalk &middot; RDS &middot; Bitbucket</div>
+          <a class="link" href="#">Read documentation &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="tag">Microservices</span>
+          <h3>Kubernetes Platform</h3>
+          <p>Microservices architecture on k3s with Istio, cert-manager and full observability (Prometheus, Grafana, Loki, Tempo). GitOps with ArgoCD.</p>
+          <div class="meta">k3s &middot; Istio &middot; ArgoCD &middot; Grafana</div>
+          <a class="link" href="#">Coming soon &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="flinks">
+        <a href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="../index.html">Switch language</a>
+      </div>
+      <div class="copy">&copy; 2026 il_ // built with html, css and a bit of js</div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>

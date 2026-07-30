@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilian L. // DevSecOps & Forense Digital</title>
+<meta name="description" content="Portfolio DevSecOps: infraestructura cloud, respuesta a incidentes, forense digital y hardening.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="logo">il<b>_</b></div>
+      <nav class="nav-links">
+        <a href="#about">sobre mí</a>
+        <a href="#skills">competencias</a>
+        <a href="#experience">experiencia</a>
+        <a href="#work">proyectos</a>
+        <a href="#contact">contacto</a>
+        <div class="lang-switch">
+          <a class="active" href="../es/index.html">ES</a>
+          <a href="../en/index.html">EN</a>
+          <a href="../bg/index.html">BG</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap hero">
+    <div>
+      <div class="eyebrow"><span class="p1">root@lab:~$</span> whoami <span class="p2">--role</span></div>
+      <h1>Hola, soy <span class="name">Ilian L.</span></h1>
+      <div class="handle">// DevSecOps &middot; SOC &middot; Forense digital <span class="cursor">&nbsp;</span></div>
+
+      <div class="bio">
+        <strong>Técnico en Sistemas de Redes</strong> especializado en <strong>ciberseguridad en entornos IT</strong>,
+        con foco en respuesta a incidentes, forense digital e infraestructura cloud segura.
+        <p style="margin-top:12px">Combino automatización de infraestructura con análisis defensivo: desde el hardening de un servidor hasta la reconstrucción de un incidente a partir de una imagen de memoria.</p>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#work">&#9656; Ver proyectos</a>
+        <a class="btn" href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="term">
+      <div class="term-bar">
+        <span></span><span></span><span></span>
+        <span class="term-title">incident_log.sh</span>
+      </div>
+      <div class="term-body">
+        <div class="ln"><span class="ts">[00:01]</span><span class="cmd">$ volatility3 -f memdump.raw windows.pslist</span></div>
+        <div class="ln"><span class="ts">[00:02]</span><span class="out">124 procesos listados &middot; 1 sospechoso marcado</span></div>
+        <div class="ln"><span class="ts">[00:03]</span><span class="cmd">$ tshark -r evid-net-01.pcap -Y "http"</span></div>
+        <div class="ln"><span class="ts">[00:04]</span><span class="warn">[WARN] beacon C2 detectado &middot; correlación VT: positiva</span></div>
+        <div class="ln"><span class="ts">[00:05]</span><span class="cmd">$ terraform apply -auto-approve</span></div>
+        <div class="ln"><span class="ts">[00:06]</span><span class="ok">[OK] infraestructura desplegada &middot; 0 errores</span></div>
+      </div>
+    </div>
+  </main>
+
+  <section class="block" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-label">Sobre mí</div>
+        <p class="bio" style="max-width:640px; margin-top:0">
+          Mi formación combina la parte de infraestructura, redes, sistemas, cloud, con la parte defensiva:
+          hardening, cumplimiento normativo y análisis forense. Me interesa especialmente la investigación
+          digital orientada a la resolución de incidentes reales, tanto desde un punto de vista técnico
+          como desde la elaboración de informes periciales claros y defendibles.
+        </p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span class="k">Formación actual</span><span class="v">Curso de especialización en Ciberseguridad en entornos IT (EQF 5)</span></div>
+        <div class="fact"><span class="k">Formación previa</span><span class="v">Técnico Superior en Administración de Sistemas en Red (EQF 5)</span></div>
+        <div class="fact"><span class="k">Enfoque</span><span class="v">DFIR &middot; SOC &middot; Infraestructura segura</span></div>
+        <div class="fact"><span class="k">Idiomas</span><span class="v">Inglés C1&ndash;C2</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-label">Competencias técnicas</div>
+      <div class="skill-groups">
+        <div class="skill-card">
+          <h3>SOC &amp; Respuesta a incidentes</h3>
+          <div class="chips">
+            <span class="chip">Wireshark</span><span class="chip">Wazuh</span><span class="chip">Suricata</span>
+            <span class="chip">Cowrie</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">T-Pot</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Forense digital</h3>
+          <div class="chips">
+            <span class="chip">Volatility 3</span><span class="chip">CAINE</span><span class="chip">FTK Imager</span>
+            <span class="chip">Autopsy</span><span class="chip">Eric Zimmerman tools</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Hardening, cumplimiento y gobierno</h3>
+          <div class="chips">
+            <span class="chip">Criptografía</span><span class="chip">Hardening Linux</span><span class="chip">Hardening Windows</span>
+            <span class="chip">ISO 27001</span><span class="chip">ENS</span><span class="chip">NIS2</span><span class="chip">RGPD</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Redes y seguridad de red</h3>
+          <div class="chips">
+            <span class="chip">OPNsense</span><span class="chip">Pi-hole</span><span class="chip">BIND9</span>
+            <span class="chip">VPN</span><span class="chip">TCP/IP</span><span class="chip">Cisco CCNAv7</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>DevSecOps &amp; infraestructura</h3>
+          <div class="chips">
+            <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Kubernetes</span><span class="chip">Docker</span>
+            <span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span>
+            <span class="chip">SonarQube</span><span class="chip">Trivy</span><span class="chip">ELK</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Ethical hacking</h3>
+          <div class="chips">
+            <span class="chip">nmap</span><span class="chip">Kali Linux</span><span class="chip">Burp Suite</span>
+            <span class="chip">Metasploit</span><span class="chip">gobuster</span><span class="chip">Nessus</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="sec-label">Experiencia</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">03/2024 &ndash; 06/2024</div>
+          <h3>Prácticas en Cloud &amp; Infraestructura</h3>
+          <div class="role">Capgemini</div>
+          <ul>
+            <li>Desarrollo de soluciones PL/SQL mediante Database Shadowing, con Oracle SQL Developer y gestión de bases de datos como Exadata y GoldenGate.</li>
+            <li>Monitorización de instancias en Azure con Prometheus, Centreon y Grafana.</li>
+            <li>Documentación sistemática de procedimientos de instalación, configuración y monitorización.</li>
+            <li>Participación en Scrum ágil, con revisiones y retrospectivas semanales de sprint.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="certifications">
+    <div class="wrap">
+      <div class="sec-label">Certificaciones</div>
+      <div class="certs-list">
+        <div class="cert"><div><h4>CCNAv7</h4><div class="issuer">Cisco</div></div><div class="date">09/2023</div></div>
+        <div class="cert"><div><h4>Certified Kubernetes Administrator (CKA)</h4><div class="issuer">Udemy</div></div><div class="date">08/2024</div></div>
+        <div class="cert"><div><h4>DevOps: de principiante a avanzado</h4><div class="issuer">Udemy</div></div><div class="date">06/2024</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="sec-label">Proyectos</div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">Security &middot; Azure</span>
+          <h3>Honeypot con Cowrie</h3>
+          <p>Despliegue de honeypot en Azure con port knocking dinámico vía iptables y alertas en tiempo real por Telegram. Análisis forense del tráfico capturado.</p>
+          <div class="meta">Cowrie &middot; iptables &middot; Telegram &middot; Azure</div>
+          <a class="link" href="#">Leer documentación &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="tag">CI/CD &middot; AWS</span>
+          <h3>Pipeline CI/CD en AWS</h3>
+          <p>Pipeline completo con Elastic Beanstalk, CodeBuild, CodePipeline y RDS, integrado con Bitbucket. Despliegue automatizado de extremo a extremo.</p>
+          <div class="meta">CodePipeline &middot; Beanstalk &middot; RDS &middot; Bitbucket</div>
+          <a class="link" href="#">Leer documentación &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="tag">Microservicios</span>
+          <h3>Plataforma en Kubernetes</h3>
+          <p>Arquitectura de microservicios sobre k3s con Istio, cert-manager y observabilidad completa (Prometheus, Grafana, Loki, Tempo). GitOps con ArgoCD.</p>
+          <div class="meta">k3s &middot; Istio &middot; ArgoCD &middot; Grafana</div>
+          <a class="link" href="#">Próximamente &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="flinks">
+        <a href="https://github.com/tuusuario" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="../index.html">Cambiar idioma</a>
+      </div>
+      <div class="copy">&copy; 2026 il_ // hecho con html, css y un poco de js</div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>
